@@ -9,7 +9,7 @@
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 
-[**Explore Live App**](https://online-shopper-intent-predictor.streamlit.app/) · [**Report Bug**](https://github.com/YOUR_USERNAME/online-shopper-predictor/issues) · [**Request Feature**](https://github.com/YOUR_USERNAME/online-shopper-predictor/issues)
+[**Explore Live App**](https://online-shopper-intent-predictor.streamlit.app/) · [**Report Bug**](https://github.com/techiiedev/online-shopper-predictor/issues) · [**Request Feature**](https://github.com/techiiedev/online-shopper-predictor/issues)
 
 </div>
 
@@ -230,7 +230,7 @@ online-shopper-predictor/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/online-shopper-predictor.git
+   git clone https://github.com/techiiedev/online-shopper-predictor.git
    cd online-shopper-predictor
    ```
 
